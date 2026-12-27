@@ -1,6 +1,8 @@
 # Nightglass
 
-A calm color theme for VS Code with warm clay names, blue keywords and soft italics. It comes in five versions, with an optional see-through left panel.
+I wanted to see my wallpaper behind the file list without making my code hard to read. So in Nightglass the left panel can be see-through, and the editor stays solid.
+
+Variables are clay, keywords are blue, and comments are in italics. There are five versions, including a light one and one without italics. The see-through panel is optional and needs one more extension (steps below).
 
 <!-- screenshots start -->
 
@@ -28,11 +30,10 @@ A calm color theme for VS Code with warm clay names, blue keywords and soft ital
 
 ## Install
 
-1. Download `nightglass-theme.vsix` from the latest release on this project's GitHub page.
-2. In VS Code, press `Cmd+Shift+P` (`Ctrl+Shift+P` on Windows and Linux) and run **Extensions: Install from VSIX...**.
-3. Choose the file you downloaded.
+1. In VS Code, open the Extensions view with `Cmd+Shift+X` (`Ctrl+Shift+X` on Windows and Linux).
+2. Search for **Nightglass** and click **Install**.
 
-To update later, install the newer file the same way.
+You can also download `nightglass-theme.vsix` from the [latest release](https://github.com/Yared-betsega/nightglass-theme/releases/latest), then run **Extensions: Install from VSIX...** from the Command Palette.
 
 ## Choose a theme
 

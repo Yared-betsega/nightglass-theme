@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#e38b71"/><stop offset="0.5" stop-color="#8a6bc4"/><stop offset="1" stop-color="#3fa9a8"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="54"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#glow)"/>
+    <rect x="90" width="166" height="256" fill="#1a1a1a"/>
+    <rect x="88" width="3" height="256" fill="#ffffff" opacity="0.35"/>
+    <path transform="translate(7 0)" d="M58 101a30 30 0 1 0 8 45a24 24 0 0 1-8-45z" fill="#ffffff" opacity="0.94"/>
+  </g>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="52.5" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="3"/>
+  <g stroke-width="17" stroke-linecap="round">
+    <path d="M122 80h26" stroke="#7e9eec"/><path d="M178 80h34" stroke="#63bebb"/>
+    <path d="M140 128h62" stroke="#e38b71"/>
+    <path d="M140 176h20" stroke="#7e9eec"/><path d="M190 176h22" stroke="#94b27e"/>
+  </g>
+</svg>

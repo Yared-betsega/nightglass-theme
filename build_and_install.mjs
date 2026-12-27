@@ -220,10 +220,20 @@ writeFileSync(join(extension_folder, "README.md"), make_packaged_readme());
 copyFileSync(join(project_folder, "see_through_left_panel.css"), join(extension_folder, "see_through_left_panel.css"));
 copyFileSync(join(project_folder, "LICENSE"), join(extension_folder, "LICENSE.txt"));
 
-// The identifier stays fixed so renaming the theme updates this extension instead of adding another.
-const extension = { name: "nightglass-theme", displayName: theme_name, description: "Calm dark, black, eye comfort and light themes, with an optional see-through left panel.", version: "1.0.0", publisher: "local", license: "MIT", engines: { vscode: "^1.80.0" }, categories: ["Themes"], contributes: { themes: theme_entries } };
+copyFileSync(join(project_folder, "images", "icon.png"), join(extension_folder, "icon.png"));
+
+// The name and publisher together identify the extension, so changing either one would make VS Code treat it as a new extension.
+const repository_address = "https://github.com/Yared-betsega/nightglass-theme";
+const extension = {
+  name: "nightglass-theme", displayName: theme_name, version: "1.0.2", publisher: "Yared-betsega", license: "MIT", icon: "icon.png",
+  description: "Dark and light themes with clay and blue code colors, and a left panel you can make see-through.",
+  repository: { type: "git", url: `${repository_address}.git` }, bugs: { url: `${repository_address}/issues` }, homepage: `${repository_address}#readme`,
+  engines: { vscode: "^1.80.0" }, categories: ["Themes"], keywords: ["theme", "color-theme", "dark", "light", "transparent"],
+  galleryBanner: { color: "#1a1a1a", theme: "dark" }, contributes: { themes: theme_entries },
+};
 writeFileSync(join(extension_folder, "package.json"), JSON.stringify(extension, null, 2));
-writeFileSync(join(build_folder, "[Content_Types].xml"), `<?xml version="1.0" encoding="utf-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension=".json" ContentType="application/json"/><Default Extension=".md" ContentType="text/markdown"/><Default Extension=".css" ContentType="text/css"/><Default Extension=".txt" ContentType="text/plain"/><Default Extension=".vsixmanifest" ContentType="text/xml"/></Types>`);
-writeFileSync(join(build_folder, "extension.vsixmanifest"), `<?xml version="1.0" encoding="utf-8"?><PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011"><Metadata><Identity Language="en-US" Id="${extension.name}" Version="${extension.version}" Publisher="${extension.publisher}"/><DisplayName>${theme_name}</DisplayName><Description xml:space="preserve">${extension.description}</Description><Categories>Themes</Categories><Properties><Property Id="Microsoft.VisualStudio.Code.Engine" Value="${extension.engines.vscode}"/></Properties><License>extension/LICENSE.txt</License></Metadata><Installation><InstallationTarget Id="Microsoft.VisualStudio.Code"/></Installation><Dependencies/><Assets><Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true"/><Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true"/></Assets></PackageManifest>`);
-execFileSync("zip", ["-qr", "nightglass-theme.vsix", "extension", "extension.vsixmanifest", "[Content_Types].xml"], { cwd: build_folder });
-execFileSync("code", ["--install-extension", join(build_folder, "nightglass-theme.vsix"), "--force"], { stdio: "inherit" });
+
+// Packages with vsce, Microsoft's own tool, which npx downloads the first time.
+const package_file = join(build_folder, "nightglass-theme.vsix");
+execFileSync("npx", ["--yes", "@vscode/vsce", "package", "--out", package_file], { cwd: extension_folder, stdio: "inherit" });
+execFileSync("code", ["--install-extension", package_file, "--force"], { stdio: "inherit" });
