@@ -1,0 +1,10 @@
+# Built files
+build/
+
+# Personal settings backups
+*_settings_backup.json
+
+# Older color palettes
+palette_*.json
+
+.DS_Store

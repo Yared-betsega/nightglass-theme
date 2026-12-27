@@ -1,0 +1,55 @@
+{
+  "theme_name": "Nightglass",
+  "bold_definitions": { "dark": true, "light": true, "eye_comfort": true },
+  "blend_left_panel": { "dark": true, "light": false, "eye_comfort": true },
+  "colors": {
+    "background":   { "dark": "#1a1a1a", "light": "#f7f8fb", "eye_comfort": "#15120f" },
+    "normal_text":  { "dark": "#a3a3a8", "light": "#454b69", "eye_comfort": "#928779" },
+    "bright_text":  { "dark": "#d6d6dd", "light": "#262b42", "eye_comfort": "#afa391" },
+    "current_line": { "dark": "#232323", "light": "#eef0f6", "eye_comfort": "#1d1915" },
+    "selection":    { "dark": "#383838", "light": "#d3dbee", "eye_comfort": "#352d25" },
+    "cursor":       { "dark": "#52b6a2", "light": "#0b7965", "eye_comfort": "#74a382" },
+    "line_numbers": { "dark": "#505050", "light": "#9aa0b8", "eye_comfort": "#5a5046" },
+    "sidebar":      { "dark": "#141414", "light": "#eceef5", "eye_comfort": "#110e0c" },
+    "panel_borders": { "dark": "#262626", "light": "#d3dbee", "eye_comfort": "#1d1915" },
+    "focus_outline": { "dark": "#52b6a2", "light": "#0b7965", "eye_comfort": "#74a382" },
+
+    "keywords":     { "dark": "#7e9eec", "light": "#3558ca", "eye_comfort": "#808fc0" },
+    "functions":    { "dark": "#63bebb", "light": "#0b747f", "eye_comfort": "#6da8a1" },
+    "strings":      { "dark": "#94b27e", "light": "#4b7334", "eye_comfort": "#8da171" },
+    "numbers":      { "dark": "#caac6b", "light": "#846400", "eye_comfort": "#bb985d" },
+    "comments":     { "dark": "#7f7f86", "light": "#6f6f75", "eye_comfort": "#857b70" },
+    "variables":    { "dark": "#e38b71", "light": "#b0482b", "eye_comfort": "#cd8266" },
+    "parameters":   { "dark": "#e38b71", "light": "#b0482b", "eye_comfort": "#cd8266" },
+    "types":        { "dark": "#bb9ad3", "light": "#8445aa", "eye_comfort": "#ab8bb6" },
+    "decorators":   { "dark": "#63bebb", "light": "#0b747f", "eye_comfort": "#6da8a1" },
+    "operators":    { "dark": "#8f8f96", "light": "#5d616e", "eye_comfort": "#928779" },
+    "punctuation":  { "dark": "#8f8f96", "light": "#5d616e", "eye_comfort": "#928779" },
+    "properties":   { "dark": "#e38b71", "light": "#b0482b", "eye_comfort": "#cd8266" },
+    "tags":         { "dark": "#7e9eec", "light": "#3558ca", "eye_comfort": "#808fc0" },
+
+    "self_name": { "dark": "#7e9eec", "light": "#3558ca", "eye_comfort": "#808fc0" },
+    "bracket_1": { "dark": "#8f8f96", "light": "#5d616e", "eye_comfort": "#928779" },
+    "bracket_2": { "dark": "#63bebb", "light": "#0b747f", "eye_comfort": "#6da8a1" },
+    "bracket_3": { "dark": "#bb9ad3", "light": "#8445aa", "eye_comfort": "#ab8bb6" },
+    "muted_text": { "dark": "#848484", "light": "#686e8e", "eye_comfort": "#857b70" },
+    "accent": { "dark": "#52b6a2", "light": "#0b7965", "eye_comfort": "#74a382" },
+    "interface_blue": { "dark": "#77adfc", "light": "#1e62be", "eye_comfort": "#789cc4" },
+    "interface_magenta": { "dark": "#b8648f", "light": "#a83a74", "eye_comfort": "#bf607e" },
+    "links_and_cyan": { "dark": "#69a1b8", "light": "#0b7493", "eye_comfort": "#6a979d" },
+
+    "errors":       { "dark": "#c9688f", "light": "#a83a74", "eye_comfort": "#cb6367" },
+    "warnings":     { "dark": "#cfc38f", "light": "#8a6500", "eye_comfort": "#b39d59" },
+    "git_added":    { "dark": "#56b3a0", "light": "#0b7a66", "eye_comfort": "#72a080" },
+    "git_modified": { "dark": "#8db4d9", "light": "#1668a8", "eye_comfort": "#7699c0" },
+    "git_deleted":  { "dark": "#b8648f", "light": "#a83a74", "eye_comfort": "#bf607e" }
+  },
+  "black_overrides": {
+    "background": "#000000",
+    "sidebar": "#000000",
+    "current_line": "#141414",
+    "selection": "#333333",
+    "line_numbers": "#5c5c5c",
+    "panel_borders": "#242424"
+  }
+}

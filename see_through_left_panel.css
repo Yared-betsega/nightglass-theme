@@ -1,0 +1,40 @@
+/* Loaded by the Vibrancy Continued extension through vscode_vibrancy.imports.
+   Every Nightglass theme gets a see-through left panel; all other themes stay solid.
+   After editing this file, run "Reload Vibrancy" and restart VS Code. */
+
+/* The tint behind the left panel. The last number is how solid it is: 0 is clear, 1 is solid. */
+html:has(.monaco-workbench:is([class*="nightglass-theme-themes-dark-json"], [class*="nightglass-theme-themes-dark_no_italics-json"])) {
+  background: rgba(26, 26, 26, 0.35) !important;
+}
+html:has(.monaco-workbench[class*="nightglass-theme-themes-black-json"]) {
+  background: rgba(0, 0, 0, 0.45) !important;
+}
+html:has(.monaco-workbench[class*="nightglass-theme-themes-eye_comfort-json"]) {
+  background: rgba(21, 18, 15, 0.45) !important;
+}
+html:has(.monaco-workbench[class*="nightglass-theme-themes-light-json"]) {
+  background: rgba(236, 238, 245, 0.8) !important;
+}
+
+/* Nightglass: clear the solid layers behind the left panel. */
+.monaco-workbench.monaco-workbench[class*="nightglass-theme-themes-"].floating-panels .part.sidebar.sidebar {
+  --modern-ui-opaque-sidebar-background: transparent !important;
+  background-color: transparent !important;
+}
+.monaco-workbench.monaco-workbench[class*="nightglass-theme-themes-"].floating-panels .part.sidebar.sidebar > :is(.content, .title) {
+  background-color: transparent !important;
+}
+
+/* Other themes: put back the solid colors that Vibrancy removes. */
+.monaco-workbench.monaco-workbench:not([class*="nightglass-theme-themes-"]) {
+  background-color: var(--vscode-editor-background) !important;
+}
+.monaco-workbench.monaco-workbench:not([class*="nightglass-theme-themes-"]) .part.titlebar {
+  background-color: var(--vscode-titleBar-activeBackground) !important;
+}
+.monaco-workbench.monaco-workbench:not([class*="nightglass-theme-themes-"]) .part.activitybar {
+  background-color: var(--vscode-activityBar-background) !important;
+}
+.monaco-workbench.monaco-workbench.monaco-workbench:not([class*="nightglass-theme-themes-"]) .part.sidebar {
+  background-color: var(--vscode-sideBar-background) !important;
+}
