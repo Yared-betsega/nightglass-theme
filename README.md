@@ -96,6 +96,10 @@ Your Nightglass theme keeps working, with a solid left panel.
 - **The panel looks almost black.** It shows a blurred view of whatever is behind the window, so a dark window or wallpaper makes it look solid. Hide your other apps with `Cmd+Option+H` to check.
 - **The panel is still solid.** Check that the path in `vscode_vibrancy.imports` is correct, then run **Reload Vibrancy** and restart.
 
+## License
+
+Nightglass is available under the [MIT License](https://github.com/Yared-betsega/nightglass-theme/blob/main/LICENSE).
+
 <!-- screenshots start -->
 
 ---
